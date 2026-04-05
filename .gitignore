@@ -1,0 +1,13 @@
+# Compiled binaries
+bin/
+build/
+
+# Database files (don't want to expose data)
+data/
+
+# Object files
+*.o
+
+# Executables
+*.out
+*.exe
